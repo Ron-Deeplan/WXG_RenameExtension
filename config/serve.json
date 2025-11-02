@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://wxg365.sharepoint.com/sites/TestSiteCollection",
+      "customActions": {
+        "88834c33-9274-43a2-82b2-38d8c68c337f": {
+          "location": "ClientSideExtension.ListViewCommandSet.CommandBar",
+          "properties": {
+            "sampleTextOne": "One item is selected in the list",
+            "sampleTextTwo": "This command is always visible."
+          }
+        }
+      }
+    },
+    "renameEditNoDeleteListView": {
+      "pageUrl": "https://wxg365.sharepoint.com/sites/TestSiteCollection",
+      "customActions": {
+        "88834c33-9274-43a2-82b2-38d8c68c337f": {
+          "location": "ClientSideExtension.ListViewCommandSet.CommandBar",
+          "properties": {
+            "sampleTextOne": "One item is selected in the list",
+            "sampleTextTwo": "This command is always visible."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+@font-face {
+    font-family: "Rubik";
+    src: url("./assets/fonts/Rubik-Regular.ttf");
+}
+
+@font-face {
+    font-family: "Calibri";
+    src: url("./assets/fonts/calibri.ttf");
+}
+// Color for title
+$primaryDeepBlue: #0d4282;
+
+// Global RTL fixes for Autocomplete dropdowns
+:global {
+    .MuiAutocomplete-popper {
+        direction: rtl !important;
+        
+        .MuiAutocomplete-paper {
+            direction: rtl !important;
+            text-align: right !important;
+        }
+        
+        .MuiAutocomplete-listbox {
+            direction: rtl !important;
+            text-align: right !important;
+        }
+    }
+    
+    // Ensure blur effects work properly
+    * {
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+    }
+    
+    // Force hardware acceleration for blur effects
+    .loading span {
+        -webkit-transform: translateZ(0);
+        transform: translateZ(0);
+        will-change: filter, opacity, transform;
+    }
+
+    // Hide rename button with automation ID
+    // button[data-automationid="renameCommand"] {
+    //     display: none !important;
+    // }
+}

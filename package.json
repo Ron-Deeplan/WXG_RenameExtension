@@ -1,0 +1,57 @@
+{
+  "name": "custom-rename-list-view",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": ">=18.17.1 <19.0.0"
+  },
+  "main": "lib/index.js",
+  "scripts": {
+    "start": "fast-serve --config=default --eslint=false --fullScreenErrors=true --hotRefresh=false --reactProfiling=true",
+    "build": "npm run versionHandler && npm run clean && npm run bundle && npm run package-solution && npm run open-explorer",
+    "versionHandler": "node ./devServices/versionHandler.service.js",
+    "createCmp": "node ./devServices/createCmp.js",
+    "clean": "gulp clean",
+    "bundle": "gulp bundle --ship",
+    "package-solution": "gulp package-solution --ship",
+    "open-explorer": "start sharepoint\\solution",
+    "serve": "fast-serve"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@microsoft/decorators": "1.20.0",
+    "@microsoft/sp-core-library": "1.20.0",
+    "@microsoft/sp-dialog": "1.20.0",
+    "@microsoft/sp-listview-extensibility": "1.20.0",
+    "@mui/icons-material": "^6.4.8",
+    "@mui/material": "^6.4.8",
+    "@mui/stylis-plugin-rtl": "^7.3.3",
+    "@mui/x-date-pickers-pro": "^7.28.0",
+    "@pnp/graph": "^4.11.0",
+    "@pnp/sp": "^4.11.0",
+    "@pnp/spfx-controls-react": "^3.22.0",
+    "axios": "^1.12.2",
+    "react-hot-toast": "^2.5.2",
+    "stylis": "^4.3.6",
+    "stylis-plugin-rtl": "^2.1.1",
+    "react": "17.0.1",
+    "react-dom": "17.0.1",
+    "tslib": "2.3.1"
+  },
+  "devDependencies": {
+    "@microsoft/eslint-config-spfx": "1.20.2",
+    "@microsoft/eslint-plugin-spfx": "1.20.2",
+    "@microsoft/rush-stack-compiler-4.7": "0.1.0",
+    "@microsoft/sp-build-web": "1.20.2",
+    "@microsoft/sp-module-interfaces": "1.20.2",
+    "@rushstack/eslint-config": "4.0.1",
+    "@types/stylis": "^4.2.7",
+    "@types/webpack-env": "~1.15.2",
+    "ajv": "^6.12.5",
+    "eslint": "8.57.0",
+    "gulp": "4.0.2",
+    "spfx-fast-serve-helpers": "~1.20.0",
+    "typescript": "4.7.4"
+  }
+}

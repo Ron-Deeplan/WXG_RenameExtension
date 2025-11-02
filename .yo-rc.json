@@ -1,0 +1,24 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "RenameEditNoDeleteListView",
+    "componentType": "extension",
+    "extensionType": "ListViewCommandSet",
+    "componentName": "RenameEditNoDeleteListView",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.17.1",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "rename-edit-no-delete-list-view",
+    "libraryId": "59d23b1d-bae9-497e-b9f6-36ef0031154e",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionShortDescription": "RenameEditNoDeleteListView description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}
